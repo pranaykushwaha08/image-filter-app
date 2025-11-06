@@ -1,0 +1,41 @@
+/* Import the Poppins font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* Define Global CSS Variables */
+:root {
+  --font-family: 'Poppins', sans-serif;
+  --primary-color: #007bff;
+  --primary-hover-color: #0056b3;
+  --text-color: #2c3e50;
+  --card-shadow: rgba(31, 38, 135, 0.37);
+  --border-radius-md: 12px;
+  --border-radius-lg: 20px;
+}
+
+/* CSS Reset and Box-Sizing */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Apply Base Styles and the new Gradient Background */
+body {
+  font-family: var(--font-family);
+  color: var(--text-color);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  
+  /* The beautiful new background */
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+}
+
+/* Ensure images are responsive and well-behaved */
+img {
+  max-width: 100%;
+  display: block;
+}
