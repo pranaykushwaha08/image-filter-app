@@ -1,16 +1,91 @@
-# React + Vite
+# ✨ Image Filter Pro
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![Vercel Deployment](https://img.shields.io/badge/Vercel-Deployed-brightgreen?style=for-the-badge&logo=vercel)
+![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)
 
-Currently, two official plugins are available:
+A sleek, modern web application built with React and Vite that allows you to upload images and apply a variety of beautiful filters in real-time. This project showcases a fast, intuitive, and visually pleasing image editing experience right in your browser, complete with a stunning glassmorphism UI.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+<br/>
 
-## React Compiler
+<a href="<!-- 🚀 YOUR-VERCEL-URL-HERE 🚀 -->" target="_blank">
+  <img src="https://img.shields.io/badge/View_Live_Demo-2e96ea?style=for-the-badge&logo=vercel&logoColor=white" alt="View Live Demo"/>
+</a>
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+<br/>
 
-## Expanding the ESLint configuration
+ 📸 Screenshot of app
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+ ![App Screenshot](./public/screenshot.png)
+ Outside
+
+ ![App Screenshot](./public/screenshot2.png)
+ Inside
+
+<br/>
+
+
+
+## 🚀 Core Features
+
+-   **🖼️ Image Upload:** Easily upload images from your local device.
+-   **🎨 Real-time Filters:** Instantly preview various CSS filters like Grayscale, Sepia, Blur, and more.
+-   **↔️ Side-by-Side View:** Compare the original and filtered images directly.
+-   **💾 Download Functionality:** Save your newly filtered image directly to your device.
+-   **✨ Modern UI/UX:** A beautiful glassmorphism design that is both responsive and user-friendly.
+-   **🗑️ Clear & Reset:** Start over with a new image at any time with a single click.
+
+## 🛠️ Tech Stack
+
+This project was built using a modern frontend toolchain:
+
+-   **Framework:** [React](https://reactjs.org/)
+-   **Build Tool:** [Vite](https://vitejs.dev/)
+-   **Styling:** CSS3 with modern techniques (Flexbox, Grid, Glassmorphism)
+-   **Deployment:** [Vercel](https://vercel.com/)
+
+## ⚙️ Getting Started
+
+To get a local copy up and running, follow these simple steps.
+
+### Prerequisites
+
+You need to have [Node.js](https://nodejs.org/en/) and [npm](https://www.npmjs.com/) installed on your machine.
+
+### Installation & Setup
+
+1.  **Clone the repository:**
+    ```sh
+    git clone https://github.com/pranaykushwaha08/image-filter-app.git
+    ```
+2.  **Navigate to the project directory:**
+    ```sh
+    cd image-filter-app
+    ```
+3.  **Install NPM packages:**
+    ```sh
+    npm install
+    ```
+4.  **Run the development server:**
+    ```sh
+    npm run dev
+    ```
+    The application will be available at `http://localhost:5173`.
+
+---
+
+## ✨ Created & Maintained by Pranay Kushwaha
+
+This project was brought to life by **Pranay Kushwaha**, a passionate developer dedicated to building beautiful and functional web applications.
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranay-kushwaha-916077341/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pranaykushwaha08/)
+
+<br/>
+
+---
+
+## 📜 License
+
+This project is licensed under the MIT License. See the `LICENSE` file for more details.
