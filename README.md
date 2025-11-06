@@ -1,6 +1,6 @@
 # ✨ Image Filter Pro
 
-![Vercel Deployment](https://img.shields.io/badge/Vercel-Deployed-brightgreen?style=for-the-badge&logo=vercel)
+![Vercel Deployment](https://image-filter-app-xi.vercel.app/)
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)
 
 A sleek, modern web application built with React and Vite that allows you to upload images and apply a variety of beautiful filters in real-time. This project showcases a fast, intuitive, and visually pleasing image editing experience right in your browser, complete with a stunning glassmorphism UI.
